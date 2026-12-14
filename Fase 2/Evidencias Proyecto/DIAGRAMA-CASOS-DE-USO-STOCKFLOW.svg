@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="2140" viewBox="0 0 1900 2140" role="img" aria-labelledby="title description">
+  <title id="title">Diagrama de casos de uso de StockFlow</title>
+  <desc id="description">Diagrama UML con Administrador, Pañolero, Profesor y servicio de correo SMTP como actores y las funciones implementadas por StockFlow.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #17243b; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 18px; fill: #53647b; }
+      .boundary { fill: #ffffff; stroke: #8d9bb0; stroke-width: 2.5; }
+      .boundary-title { font-size: 24px; font-weight: 700; fill: #1b4e75; }
+      .boundary-subtitle { font-size: 15px; fill: #61728a; }
+      .association { fill: none; stroke: #8695a9; stroke-width: 2.2; }
+      .generalization { fill: none; stroke: #58677c; stroke-width: 2.2; }
+      .actor-shape { fill: none; stroke: #263b59; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .actor-name { font-size: 17px; font-weight: 700; text-anchor: middle; }
+      .actor-note { font-size: 14px; fill: #5c6e86; text-anchor: middle; }
+      .usecase { fill: #edf4ff; stroke: #5279a5; stroke-width: 2.2; }
+      .usecase-admin { fill: #f3edff; stroke: #8062ad; stroke-width: 2.2; }
+      .usecase-system { fill: #eaf7f4; stroke: #39877b; stroke-width: 2.2; }
+      .usecase-label { font-size: 17px; font-weight: 600; text-anchor: middle; }
+      .note-box { fill: #fff9e9; stroke: #d3b86e; stroke-width: 1.5; }
+      .note-text { font-size: 14px; fill: #5c4d28; }
+      .small { font-size: 13px; fill: #5c6e86; }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L11,6 L1,11" fill="none" stroke="#8695a9" stroke-width="1.5" />
+    </marker>
+  </defs>
+
+  <rect width="1900" height="2140" fill="#f4f7fb" />
+  <text class="title" x="70" y="58">Diagrama de casos de uso — StockFlow</text>
+  <text class="subtitle" x="70" y="88">Funciones observables en la aplicación y permisos definidos por sus perfiles de acceso</text>
+
+  <rect class="boundary" x="360" y="105" width="1200" height="1855" rx="18" />
+  <text class="boundary-title" x="395" y="150">Sistema StockFlow</text>
+  <text class="boundary-subtitle" x="395" y="176">Gestión de inventario, préstamos y catálogos</text>
+
+  <g aria-label="Asociaciones de actores">
+    <path class="association" d="M222 380 L805 175" />
+    <path class="association" d="M222 380 L805 435" />
+    <path class="association" d="M222 380 L805 565" />
+    <path class="association" d="M222 380 L805 695" />
+    <path class="association" d="M222 380 L805 825" />
+    <path class="association" d="M222 380 L805 955" />
+    <path class="association" d="M222 380 L805 1085" />
+    <path class="association" d="M222 380 L805 1215" />
+    <path class="association" d="M222 380 L805 1345" />
+    <path class="association" d="M222 380 L805 1475" />
+    <path class="association" d="M222 380 L805 1605" />
+    <path class="association" d="M222 380 L805 1735" />
+
+    <path class="association" d="M216 1394 H330 V175 H805" />
+    <path class="association" d="M216 1394 L805 1215" />
+    <path class="association" d="M216 1394 L805 1345" />
+    <path class="association" d="M216 1394 L805 1475" />
+
+    <path class="association" d="M121 834 H320 V305 H805" />
+
+    <path class="association" d="M1295 1865 L1679 1854" />
+
+    <path class="generalization" d="M95 885 L95 600 L155 470" />
+    <path class="generalization" d="M285 885 L285 600 L225 470" />
+    <path d="M155 470 L190 445 L225 470 Z" fill="#ffffff" stroke="#58677c" stroke-width="2.2" />
+  </g>
+
+  <g aria-label="Actores">
+    <g>
+      <circle class="actor-shape" cx="190" cy="340" r="20" />
+      <path class="actor-shape" d="M190 360 L190 410 M158 380 L222 380 M190 410 L163 445 M190 410 L217 445" />
+      <text class="actor-name" x="190" y="500">Usuario operativo</text>
+      <text class="actor-note" x="190" y="521">(Administrador y Pañolero)</text>
+    </g>
+
+    <g>
+      <circle class="actor-shape" cx="95" cy="800" r="18" />
+      <path class="actor-shape" d="M95 818 L95 858 M69 834 L121 834 M95 858 L74 885 M95 858 L116 885" />
+      <text class="actor-name" x="95" y="914">Administrador</text>
+    </g>
+
+    <g>
+      <circle class="actor-shape" cx="285" cy="800" r="18" />
+      <path class="actor-shape" d="M285 818 L285 858 M259 834 L311 834 M285 858 L264 885 M285 858 L306 885" />
+      <text class="actor-name" x="285" y="914">Pañolero</text>
+    </g>
+
+    <g>
+      <circle class="actor-shape" cx="190" cy="1360" r="18" />
+      <path class="actor-shape" d="M190 1378 L190 1418 M164 1394 L216 1394 M190 1418 L169 1445 M190 1418 L211 1445" />
+      <text class="actor-name" x="190" y="1474">Profesor</text>
+    </g>
+
+    <g>
+      <circle class="actor-shape" cx="1705" cy="1820" r="18" />
+      <path class="actor-shape" d="M1705 1838 L1705 1878 M1679 1854 L1731 1854 M1705 1878 L1684 1905 M1705 1878 L1726 1905" />
+      <text class="actor-name" x="1705" y="1933">Servicio de correo</text>
+      <text class="actor-note" x="1705" y="1953">SMTP</text>
+    </g>
+  </g>
+
+  <g aria-label="Casos de uso">
+    <ellipse class="usecase" cx="1050" cy="175" rx="245" ry="43" />
+    <text class="usecase-label" x="1050" y="181">Autenticar cuenta (iniciar / cerrar sesión)</text>
+
+    <ellipse class="usecase-admin" cx="1050" cy="305" rx="245" ry="43" />
+    <text class="usecase-label" x="1050" y="311">Administrar cuentas de usuario</text>
+
+    <ellipse class="usecase" cx="1050" cy="435" rx="245" ry="43" />
+    <text class="usecase-label" x="1050" y="441">Consultar panel y alertas de inventario</text>
+
+    <ellipse class="usecase" cx="1050" cy="565" rx="245" ry="43" />
+    <text class="usecase-label" x="1050" y="559">
+      <tspan x="1050" dy="0">Administrar inventario</tspan>
+      <tspan x="1050" dy="20">(productos, existencias y archivo)</tspan>
+    </text>
+
+    <ellipse class="usecase" cx="1050" cy="695" rx="245" ry="43" />
+    <text class="usecase-label" x="1050" y="689">
+      <tspan x="1050" dy="0">Importar / exportar datos</tspan>
+      <tspan x="1050" dy="20">(inventario y clientes en Excel)</tspan>
+    </text>
+
+    <ellipse class="usecase" cx="1050" cy="825" rx="245" ry="43" />
+    <text class="usecase-label" x="1050" y="804">
+      <tspan x="1050" dy="0">Administrar catálogos</tspan>
+      <tspan x="1050" dy="19">(sedes, categorías, unidades)</tspan>
+      <tspan x="1050" dy="19">(carreras y asignaturas)</tspan>
+    </text>
+
+    <ellipse class="usecase" cx="1050" cy="955" rx="245" ry="43" />
+    <text class="usecase-label" x="1050" y="961">Administrar clientes y facturas</text>
+
+    <ellipse class="usecase" cx="1050" cy="1085" rx="245" ry="43" />
+    <text class="usecase-label" x="1050" y="1079">
+      <tspan x="1050" dy="0">Registrar, modificar o anular</tspan>
+      <tspan x="1050" dy="20">bajas de existencias</tspan>
+    </text>
+
+    <ellipse class="usecase" cx="1050" cy="1215" rx="245" ry="43" />
+    <text class="usecase-label" x="1050" y="1209">
+      <tspan x="1050" dy="0">Gestionar préstamos</tspan>
+      <tspan x="1050" dy="20">(registrar, consultar o eliminar)</tspan>
+    </text>
+
+    <ellipse class="usecase" cx="1050" cy="1345" rx="245" ry="43" />
+    <text class="usecase-label" x="1050" y="1339">
+      <tspan x="1050" dy="0">Consultar datos necesarios</tspan>
+      <tspan x="1050" dy="20">para registrar préstamos</tspan>
+    </text>
+
+    <ellipse class="usecase" cx="1050" cy="1475" rx="245" ry="43" />
+    <text class="usecase-label" x="1050" y="1481">Registrar devoluciones parciales o completas</text>
+
+    <ellipse class="usecase" cx="1050" cy="1605" rx="245" ry="43" />
+    <text class="usecase-label" x="1050" y="1611">Consultar historial de préstamos</text>
+
+    <ellipse class="usecase" cx="1050" cy="1735" rx="245" ry="43" />
+    <text class="usecase-label" x="1050" y="1741">Consultar manual de usuario</text>
+
+    <ellipse class="usecase-system" cx="1050" cy="1865" rx="245" ry="43" />
+    <text class="usecase-label" x="1050" y="1859">
+      <tspan x="1050" dy="0">Enviar alertas automáticas</tspan>
+      <tspan x="1050" dy="20">de stock bajo o sin existencias</tspan>
+    </text>
+  </g>
+
+  <g aria-label="Notas y leyenda">
+    <rect class="note-box" x="70" y="1985" width="560" height="112" rx="8" />
+    <text class="note-text" x="90" y="2012">
+      <tspan x="90" dy="0">Roles operativos: Administrador y Pañolero</tspan>
+      <tspan x="90" dy="21">comparten estas funciones. Solo Administrador</tspan>
+      <tspan x="90" dy="21">puede crear y administrar cuentas.</tspan>
+    </text>
+
+    <rect class="note-box" x="670" y="1985" width="560" height="112" rx="8" />
+    <text class="note-text" x="690" y="2012">
+      <tspan x="690" dy="0">Profesor: acceso limitado a préstamos y a los</tspan>
+      <tspan x="690" dy="21">datos necesarios para registrarlos; no administra</tspan>
+      <tspan x="690" dy="21">inventario ni consulta el historial.</tspan>
+    </text>
+
+    <rect class="note-box" x="1270" y="1985" width="560" height="112" rx="8" />
+    <text class="note-text" x="1290" y="2012">
+      <tspan x="1290" dy="0">Las alertas se disparan automáticamente al</tspan>
+      <tspan x="1290" dy="21">alcanzar stock bajo o cero; el sistema entrega</tspan>
+      <tspan x="1290" dy="21">el aviso mediante el servicio SMTP configurado.</tspan>
+    </text>
+  </g>
+
+  <text class="small" x="70" y="2120">Las líneas muestran asociaciones entre actores y funciones; las alertas de stock no requieren una acción directa del usuario.</text>
+</svg>
